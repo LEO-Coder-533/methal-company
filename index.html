@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>شركة مثال للخدمات</title>
+
+  <!-- خط عربي من جوجل (Google Fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف الـ CSS (تصميم) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- شريط التنقل (Navbar - القائمة) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">شركة <span>المثال</span></div>
+
+      <nav class="navbar">
+        <ul>
+          <li><a href="#home" class="abdo-alzengy">الرئيسية</a></li>
+          <li><a href="#services" class="abdo-alzengy">خدماتنا</a></li>
+          <li><a href="#projects" class="abdo-alzengy">المشروعات</a></li>
+          <li><a href="#contact" class="abdo-alzengy">تواصل معنا</a></li>
+        </ul>
+      </nav>
+
+      <a class="cta btn" href="#contact">اطلب عرض</a>
+    </div>
+  </header>
+
+  <!-- قسم التعريف (Hero - البانر) -->
+  <section id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>نحن نبني حلول رقمية للشركات</h1>
+        <p>خبرة عملية في تنفيذ المشاريع الاحترافية. تصميم سريع وواضح يناسب كل الأجهزة.</p>
+        <a class="btn" href="#services">شاهد الخدمات</a>
+      </div>
+      <div class="hero-image">
+        <!-- صورة مكانها هنا -->
+        <img src="media/hero.jpg" alt="صورة توضيحية">
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الخدمات -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2 class="section-title">خدماتنا</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>تصميم مواقع</h3>
+          <p>تصميم واجهات بسيطة وسريعة للزوار.</p>
+        </article>
+        <article class="card">
+          <h3>تطوير واجهات</h3>
+          <p>تحويل التصميم إلى صفحات تعمل على كل الأجهزة.</p>
+        </article>
+        <article class="card">
+          <h3>تحسين أداء</h3>
+          <p>تسريع تحميل الموقع وتجربة المستخدم.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم المحفظة / المشروعات -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <h2 class="section-title">مشروعات مختارة</h2>
+      <div class="grid">
+        <div class="project"><a target="_blank" href="https://leo-coder-533.github.io/today-s-news/">أخبار مدرسة الأقباط الإعدادية بنين</a></div>
+        <div class="project"><a target="_blank" href=" https://leo-coder-533.github.io/D-Ahmed/">عيادة د\أحمد</a></div>
+        <div class="project"><a target="_blank" href="https://aly-leo-website.netlify.app/">موقع شخصي</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم التواصل -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2 class="section-title">تواصل معنا</h2>
+
+      <div class="contact-grid">
+        <form class="contact-form" action="#" method="post">
+          <label>الاسم</label>
+          <input type="text" name="name" required>
+
+          <label>الهاتف</label>
+          <input type="tel" name="phone" required>
+
+          <label>البريد الإلكتروني</label>
+          <input type="email" name="email">
+
+          <label>الرسالة</label>
+          <textarea name="message" rows="5" required></textarea>
+
+          <div class="btn-flex">
+
+          <button class="btn" type="submit">أرسل</button>
+
+          <button class="btn" type="reset">مسح</button>
+        
+        </div>
+        </form>
+
+        <div class="contact-info">
+          <p><strong>العنوان:</strong> القاهرة - مثال</p>
+          <p><strong>التليفون:</strong> +201234567890</p>
+          <p><strong>البريد:</strong> info@example.com</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 شركة المثال. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <!-- سكربت صغير لإضافة ظل للشريط لما يتم التمرير -->
+  <script>
+    const header = document.querySelector('.site-header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 10) header.classList.add('scrolled');
+      else header.classList.remove('scrolled');
+    });
+  </script>
+</body>
+</html>
